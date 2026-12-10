@@ -1,5 +1,10 @@
 # so_long
 
+<p align="center">
+  <img src="img/solong.png">  
+</p>
+
+
 **A 2D Maze Game Developed in C Using MiniLibX**
 
 `so_long` is a 42 School project focused on developing a simple 2D game using the C programming language and the MiniLibX graphics library.
